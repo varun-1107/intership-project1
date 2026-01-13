@@ -1,0 +1,666 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: white;
+  padding: 20px;
+}
+
+/* Main container */
+.container {
+  max-width: 1000px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* Text box */
+.text-box {
+  background: #2f2c26;
+  color: white;
+  padding: 35px;
+  max-width: 500px;
+}
+
+.text-box h1 {
+  color: #d59a3a;
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.text-box p {
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.text-box a {
+  color: white;
+  text-decoration: underline;
+}
+
+/* Image area controls everything */
+.image-area {
+  position: relative;
+  max-width: 600px;
+  width: 100%;
+}
+
+/* Sand background */
+.sand-strip {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  width: 100%;
+  height: 200px;
+  background: #d59a3a;
+  z-index: 1;
+}
+
+/* Image box = FRAME */
+.image-box {
+  position: relative;
+  width: 90%;
+  height: 320px; /* VERY IMPORTANT */
+  margin-left: auto;
+  z-index: 2;
+  overflow: hidden; /* CUTS EXTRA IMAGE */
+  background: #eee;
+}
+
+/* Image itself */
+.image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* MAGIC LINE */
+  display: block;
+}
+
+/* Wrapper so it stays below */
+.learn-section {
+  max-width: 1000px;
+  margin: 80px auto;
+  padding: 0 20px;
+}
+
+/* Dark card */
+.learn-card {
+  background: #2f2c26;
+  color: white;
+  padding: 50px;
+  max-width: 520px;
+}
+
+/* Heading */
+.learn-card h2 {
+  color: #d59a3a;
+  font-size: 36px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+/* Paragraph */
+.learn-card p {
+  line-height: 1.6;
+  margin-bottom: 25px;
+  opacity: 0.9;
+}
+
+/* Button */
+.learn-btn {
+  background: white;
+  color: #d59a3a;
+  border: none;
+  padding: 12px 22px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.learn-btn:hover {
+  background: #d59a3a;
+  color: white;
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+  .learn-card {
+    padding: 30px;
+  }
+
+  .learn-card h2 {
+    font-size: 28px;
+  }
+}
+/* Section layout */
+.study-section {
+  max-width: 1100px;
+  margin: 100px auto;
+  padding: 0 20px;
+  display: flex;
+  gap: 60px;
+}
+
+/* LEFT */
+.study-left {
+  flex: 1;
+}
+
+.study-image {
+  max-width: 420px;
+  height: 280px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.study-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.study-left h2 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.study-left p {
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.study-left a {
+  color: rgb(0, 0, 0);
+  text-decoration: underline;
+}
+
+/* RIGHT */
+.study-right {
+  flex: 1;
+  position: relative;
+}
+
+.image-wrapper {
+  position: relative;
+  max-width: 360px;
+  height: 260px;
+  margin-bottom: 20px;
+}
+
+/* Sand background */
+.sand-box {
+  position: absolute;
+  right: -30px;
+  bottom: -30px;
+  width: 100%;
+  height: 100%;
+  background: #d59a3a;
+  z-index: 1;
+}
+
+/* Right image */
+.image-wrapper img {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 2;
+}
+
+.study-right h4 {
+  font-size: 14px;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.study-right p {
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.view-link {
+  font-weight: bold;
+  color: black;
+  text-decoration: none;
+  border-bottom: 2px solid black;
+}
+
+/* -------- MOBILE -------- */
+@media (max-width: 800px) {
+  .study-section {
+    flex-direction: column;
+  }
+
+  .sand-box {
+    right: 0;
+    bottom: 0;
+  }
+}
+.text {
+  color: rgb(255, 255, 255);
+}
+.learn-science-section {
+  max-width: 1100px;
+  margin: 120px auto;
+  padding: 0 20px;
+  display: flex;
+  gap: 60px;
+}
+
+/* Right title */
+.science-title {
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+
+.science-title h2 {
+  font-size: 42px;
+  line-height: 1.2;
+}
+
+/* Content area */
+.science-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+/* Each block */
+.science-box {
+  max-width: 420px;
+}
+
+/* Number circle */
+.number {
+  display: inline-block;
+  background: #d59a3a;
+  color: white;
+  font-weight: bold;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 42px;
+  margin-bottom: 15px;
+}
+
+/* Headings */
+.science-box h4 {
+  font-size: 16px;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+}
+
+/* Text */
+.science-box p {
+  line-height: 1.6;
+  margin-bottom: 15px;
+  color: #ffffff;
+}
+
+/* Link */
+.science-box a {
+  font-size: 14px;
+  font-weight: bold;
+  text-decoration: none;
+  color: black;
+  border-bottom: 2px solid black;
+}
+
+/* -------- MOBILE -------- */
+@media (max-width: 800px) {
+  .learn-science-section {
+    flex-direction: column;
+  }
+
+  .science-title h2 {
+    font-size: 32px;
+  }
+}
+.kid {
+  color: white;
+}
+.teacher-section {
+  max-width: 1100px;
+  margin: 120px auto;
+  padding: 0 20px;
+  display: flex;
+  gap: 60px;
+  align-items: center;
+}
+
+/* LEFT SIDE */
+.teacher-image-area {
+  position: relative;
+  flex: 1;
+}
+
+/* Yellow strip behind image */
+.yellow-strip {
+  position: absolute;
+  left: -30px;
+  bottom: -30px;
+  width: 80%;
+  height: 90%;
+  background: #d59a3a;
+  z-index: 1;
+}
+
+/* Image box */
+.teacher-image {
+  position: relative;
+  width: 100%;
+  max-width: 380px;
+  height: 480px;
+  z-index: 2;
+  overflow: hidden;
+}
+
+.teacher-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* RIGHT SIDE */
+.teacher-content {
+  flex: 1;
+  position: relative;
+}
+
+/* Small paragraph */
+.small-text {
+  line-height: 1.6;
+  margin-bottom: 10px;
+  color: #ededed;
+}
+
+.credit {
+  font-size: 14px;
+  color: #f5f5f5;
+}
+
+/* Title box */
+.title-box {
+  background: #f4f4f4;
+  padding: 30px;
+  margin-top: 40px;
+  max-width: 420px;
+}
+
+.title-box h2 {
+  font-size: 36px;
+  line-height: 1.2;
+}
+
+/* ---------- MOBILE ---------- */
+@media (max-width: 900px) {
+  .teacher-section {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .yellow-strip {
+    left: 0;
+    bottom: 0;
+    width: 100%;
+  }
+
+  .teacher-image {
+    height: 360px;
+  }
+
+  .title-box h2 {
+    font-size: 30px;
+  }
+}
+.article-section {
+  max-width: 1100px;
+  margin: 120px auto;
+  padding: 0 20px;
+  display: flex;
+  gap: 50px;
+}
+
+/* LEFT */
+.article-left {
+  flex: 1;
+}
+
+.article-image {
+  width: 100%;
+  height: 300px;
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+
+.article-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.article-left h3 {
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.article-left p {
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.simple-link {
+  text-decoration: underline;
+  color: black;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.simple-link:hover {
+  color: #d59a3a; /* sand/yellow color */
+}
+/* RIGHT */
+.article-right {
+  flex: 1;
+  background: #d59a3a;
+  padding: 40px;
+  color: white;
+}
+
+.article-right h2 {
+  margin-bottom: 15px;
+  font-size: 28px;
+}
+
+.article-right p {
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.article-right span {
+  font-size: 14px;
+  display: block;
+  margin-bottom: 20px;
+}
+
+.article-right a {
+  color: white;
+  text-decoration: underline;
+}
+
+.simple-btn {
+  padding: 12px 24px;
+  border: 1px solid white;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.simple-btn:hover {
+  background: white;
+  color: #d59a3a;
+}
+/* ---------- MOBILE ---------- */
+@media (max-width: 900px) {
+  .article-section {
+    flex-direction: column;
+  }
+
+  .article-image {
+    height: 220px;
+  }
+}
+.contact-section {
+  max-width: 1100px;
+  margin: 120px auto;
+  display: flex;
+}
+
+/* FORM */
+.contact-form {
+  flex: 1;
+  background: #d59a3a;
+  padding: 50px;
+  color: white;
+}
+
+.contact-form h2 {
+  font-size: 36px;
+  margin-bottom: 30px;
+}
+
+.input-row {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  outline: none;
+}
+
+.contact-form textarea {
+  height: 120px;
+  margin-bottom: 20px;
+}
+
+.checkbox {
+  display: block;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.contact-form button {
+  padding: 12px 30px;
+  border: 1px solid white;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+}
+
+/* IMAGE */
+.contact-image {
+  flex: 1;
+  position: relative;
+}
+
+.contact-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.contact-image span {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  font-size: 12px;
+  color: white;
+}
+
+/* MOBILE */
+@media (max-width: 900px) {
+  .contact-section {
+    flex-direction: column;
+  }
+
+  .contact-image {
+    height: 300px;
+  }
+
+  .input-row {
+    flex-direction: column;
+  }
+}
+/* FOOTER */
+.site-footer {
+  background: #2f2c26;
+  color: white;
+  margin-top: 120px;
+}
+
+.footer-container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 60px 20px;
+  display: flex;
+  gap: 50px;
+}
+
+.footer-container h3,
+.footer-container h4 {
+  color: #d59a3a;
+  margin-bottom: 15px;
+}
+
+.footer-left p,
+.footer-right p {
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.footer-center ul {
+  list-style: none;
+}
+
+.footer-center li {
+  margin-bottom: 10px;
+}
+
+.footer-center a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-center a:hover {
+  color: #d59a3a;
+}
+
+/* Bottom bar */
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.2);
+  text-align: center;
+  padding: 15px;
+  font-size: 13px;
+  background: #26231f;
+}
+
+/* MOBILE */
+@media (max-width: 900px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+}
